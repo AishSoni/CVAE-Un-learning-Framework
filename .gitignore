@@ -11,11 +11,13 @@ _cache_*
 *.npz
 cache/
 *.pkl
+preliminary_report.pdf
 dataset/
 classifier_ckpts/
 figures/
 archive/
 *.png
+.DS_Store
 
 run*/
 samples/
