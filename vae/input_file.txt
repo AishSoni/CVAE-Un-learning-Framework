@@ -1,0 +1,2 @@
+intial 1,2 50
+forget 2 50

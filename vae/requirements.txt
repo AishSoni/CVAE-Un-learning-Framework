@@ -1,0 +1,8 @@
+pyyaml
+torch
+torchvision
+pandas
+tqdm
+Pillow
+scipy
+numpy

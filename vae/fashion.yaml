@@ -1,0 +1,29 @@
+dataset: FashionMNIST
+
+# Image parameters (28x28 grayscale)
+channels: 1
+image_size: 28
+
+# MLP model parameters
+x_dim: 784
+h_dim1: 512
+h_dim2: 256
+z_dim: 8
+
+# Fashion-MNIST class names
+num_classes: 10
+class_names:
+  - T-shirt
+  - Trouser
+  - Pullover
+  - Dress
+  - Coat
+  - Sandal
+  - Shirt
+  - Sneaker
+  - Bag
+  - Ankle-boot
+
+# parameters for unique runs
+user: sid
+working_dir: run1
