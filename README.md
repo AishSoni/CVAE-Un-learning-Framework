@@ -1,4 +1,4 @@
-# Selective Amnesia (SA) for VAEs
+# Selective Amnesia (SA) for CVAEs
 
 # Requirements
 
